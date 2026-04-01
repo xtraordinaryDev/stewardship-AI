@@ -1,0 +1,5 @@
+fastapi>=0.110.0
+uvicorn>=0.29.0
+aiofiles>=23.0.0
+azure-ai-projects==1.0.0b10
+azure-identity>=1.16.0
