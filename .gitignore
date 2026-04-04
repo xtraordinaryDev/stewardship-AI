@@ -14,10 +14,8 @@ __pycache__/
 firebase.json
 .firebase/
 
-# Deploy scripts (contain environment-specific config)
-deploy.sh
-build.sh
-DEPLOY.md
+# Deployment config (contains secrets)
+deploy.env
 
 # Environment variables
 .env
@@ -27,6 +25,7 @@ DEPLOY.md
 # Build output
 dist/
 build/
+backend-py/static/
 
 # Logs
 *.log
